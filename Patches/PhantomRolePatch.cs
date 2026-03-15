@@ -1,10 +1,10 @@
 using AmongUs.GameOptions;
 using Hazel;
 using Il2CppInterop.Runtime.InteropTypes.Arrays;
-using TOHE.Roles.Core;
+using TOHI.Roles.Core;
 using UnityEngine;
 
-namespace TOHE.Patches;
+namespace TOHI.Patches;
 
 [HarmonyPatch(typeof(PlayerControl))]
 public static class PhantomRolePatch

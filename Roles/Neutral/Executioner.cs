@@ -1,10 +1,10 @@
 using Hazel;
-using TOHE.Modules.Rpc;
-using TOHE.Roles.AddOns.Common;
-using TOHE.Roles.Core;
-using static TOHE.Options;
+using TOHI.Modules.Rpc;
+using TOHI.Roles.AddOns.Common;
+using TOHI.Roles.Core;
+using static TOHI.Options;
 
-namespace TOHE.Roles.Neutral;
+namespace TOHI.Roles.Neutral;
 
 internal class Executioner : RoleBase
 {
@@ -35,7 +35,7 @@ internal class Executioner : RoleBase
     [
         CustomRoles.Amnesiac,
         CustomRoles.Maverick,
-        CustomRoles.CrewmateTOHE,
+        CustomRoles.CrewmateTOHI,
         CustomRoles.Celebrity,
         CustomRoles.Bodyguard,
         CustomRoles.Dictator,
@@ -45,7 +45,7 @@ internal class Executioner : RoleBase
         CustomRoles.Opportunist,
         CustomRoles.Pursuer,
         CustomRoles.Refugee,
-        CustomRoles.TrackerTOHE,
+        CustomRoles.TrackerTOHI,
         CustomRoles.Sheriff,
         CustomRoles.Deputy,
         CustomRoles.Medic,

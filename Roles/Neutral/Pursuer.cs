@@ -1,10 +1,10 @@
 using AmongUs.GameOptions;
-using TOHE.Modules;
-using TOHE.Roles.Core;
+using TOHI.Modules;
+using TOHI.Roles.Core;
 using UnityEngine;
-using static TOHE.Translator;
+using static TOHI.Translator;
 
-namespace TOHE.Roles.Neutral;
+namespace TOHI.Roles.Neutral;
 
 internal class Pursuer : RoleBase
 {

@@ -1,13 +1,13 @@
 using AmongUs.GameOptions;
 using Hazel;
-using TOHE.Modules;
-using TOHE.Modules.Rpc;
-using TOHE.Roles.Core;
-using TOHE.Roles.Double;
-using static TOHE.Options;
-using static TOHE.Translator;
+using TOHI.Modules;
+using TOHI.Modules.Rpc;
+using TOHI.Roles.Core;
+using TOHI.Roles.Double;
+using static TOHI.Options;
+using static TOHI.Translator;
 
-namespace TOHE.Roles.Neutral;
+namespace TOHI.Roles.Neutral;
 
 internal class Shroud : RoleBase
 {

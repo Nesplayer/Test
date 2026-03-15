@@ -1,7 +1,7 @@
 using Hazel;
 using InnerNet;
 
-namespace TOHE.Modules.Rpc
+namespace TOHI.Modules.Rpc
 {
     class RpcGuessKill : BaseModdedRpc
     {

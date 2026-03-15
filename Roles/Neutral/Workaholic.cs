@@ -1,10 +1,10 @@
 using AmongUs.GameOptions;
-using static TOHE.MeetingHudStartPatch;
-using static TOHE.Options;
-using static TOHE.Translator;
+using static TOHI.MeetingHudStartPatch;
+using static TOHI.Options;
+using static TOHI.Translator;
 
 //Thanks TOH_Y
-namespace TOHE.Roles.Neutral;
+namespace TOHI.Roles.Neutral;
 
 internal class Workaholic : RoleBase
 {

@@ -1,7 +1,7 @@
-using TOHE.Roles.Core;
-using static TOHE.Options;
+using TOHI.Roles.Core;
+using static TOHI.Options;
 
-namespace TOHE.Roles.Crewmate;
+namespace TOHI.Roles.Crewmate;
 
 internal class Bodyguard : RoleBase
 {

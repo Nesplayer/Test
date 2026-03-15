@@ -1,11 +1,11 @@
 using AmongUs.GameOptions;
 using Hazel;
-using TOHE.Modules.Rpc;
-using TOHE.Roles.Core;
-using static TOHE.MeetingHudStartPatch;
-using static TOHE.Translator;
+using TOHI.Modules.Rpc;
+using TOHI.Roles.Core;
+using static TOHI.MeetingHudStartPatch;
+using static TOHI.Translator;
 
-namespace TOHE.Roles.Impostor;
+namespace TOHI.Roles.Impostor;
 
 internal class Blackmailer : RoleBase
 {

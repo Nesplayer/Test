@@ -2,21 +2,21 @@ using Hazel;
 using System;
 using System.Text.RegularExpressions;
 using TMPro;
-using TOHE.Modules;
-using TOHE.Modules.ChatManager;
-using TOHE.Modules.Rpc;
-using TOHE.Patches;
-using TOHE.Roles.AddOns.Common;
-using TOHE.Roles.Core;
-using TOHE.Roles.Coven;
-using TOHE.Roles.Crewmate;
-using TOHE.Roles.Double;
-using TOHE.Roles.Impostor;
-using TOHE.Roles.Neutral;
+using TOHI.Modules;
+using TOHI.Modules.ChatManager;
+using TOHI.Modules.Rpc;
+using TOHI.Patches;
+using TOHI.Roles.AddOns.Common;
+using TOHI.Roles.Core;
+using TOHI.Roles.Coven;
+using TOHI.Roles.Crewmate;
+using TOHI.Roles.Double;
+using TOHI.Roles.Impostor;
+using TOHI.Roles.Neutral;
 using UnityEngine;
-using static TOHE.Translator;
+using static TOHI.Translator;
 
-namespace TOHE;
+namespace TOHI;
 
 public static class GuessManager
 {
@@ -874,29 +874,29 @@ public static class GuessManager
                 List<CustomRoles> listOfRoles = CustomRolesHelper.AllRoles.Where(role => !role.IsGhostRole() && (role.IsEnable() || role.RoleExist(countDead: true))).ToList();
 
                 // Always show
-                if (!listOfRoles.Contains(CustomRoles.ImpostorTOHE))
-                    listOfRoles.Add(CustomRoles.ImpostorTOHE);
+                if (!listOfRoles.Contains(CustomRoles.ImpostorTOHI))
+                    listOfRoles.Add(CustomRoles.ImpostorTOHI);
 
-                if (!listOfRoles.Contains(CustomRoles.ShapeshifterTOHE))
-                    listOfRoles.Add(CustomRoles.ShapeshifterTOHE);
+                if (!listOfRoles.Contains(CustomRoles.ShapeshifterTOHI))
+                    listOfRoles.Add(CustomRoles.ShapeshifterTOHI);
 
-                if (!listOfRoles.Contains(CustomRoles.CrewmateTOHE))
-                    listOfRoles.Add(CustomRoles.CrewmateTOHE);
+                if (!listOfRoles.Contains(CustomRoles.CrewmateTOHI))
+                    listOfRoles.Add(CustomRoles.CrewmateTOHI);
 
-                if (!listOfRoles.Contains(CustomRoles.ScientistTOHE))
-                    listOfRoles.Add(CustomRoles.ScientistTOHE);
+                if (!listOfRoles.Contains(CustomRoles.ScientistTOHI))
+                    listOfRoles.Add(CustomRoles.ScientistTOHI);
 
-                if (!listOfRoles.Contains(CustomRoles.EngineerTOHE))
-                    listOfRoles.Add(CustomRoles.EngineerTOHE);
+                if (!listOfRoles.Contains(CustomRoles.EngineerTOHI))
+                    listOfRoles.Add(CustomRoles.EngineerTOHI);
 
-                if (!listOfRoles.Contains(CustomRoles.TrackerTOHE))
-                    listOfRoles.Add(CustomRoles.TrackerTOHE);
+                if (!listOfRoles.Contains(CustomRoles.TrackerTOHI))
+                    listOfRoles.Add(CustomRoles.TrackerTOHI);
 
-                if (!listOfRoles.Contains(CustomRoles.PhantomTOHE))
-                    listOfRoles.Add(CustomRoles.PhantomTOHE);
+                if (!listOfRoles.Contains(CustomRoles.PhantomTOHI))
+                    listOfRoles.Add(CustomRoles.PhantomTOHI);
 
-                if (!listOfRoles.Contains(CustomRoles.DetectiveTOHE))
-                    listOfRoles.Add(CustomRoles.DetectiveTOHE);
+                if (!listOfRoles.Contains(CustomRoles.DetectiveTOHI))
+                    listOfRoles.Add(CustomRoles.DetectiveTOHI);
 
                 if (!listOfRoles.Contains(CustomRoles.Amnesiac))
                     listOfRoles.Add(CustomRoles.Amnesiac);

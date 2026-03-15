@@ -1,15 +1,15 @@
 using AmongUs.GameOptions;
 using Hazel;
 using System.Text;
-using TOHE.Modules;
-using TOHE.Modules.Rpc;
-using TOHE.Roles.Core;
-using TOHE.Roles.Neutral;
+using TOHI.Modules;
+using TOHI.Modules.Rpc;
+using TOHI.Roles.Core;
+using TOHI.Roles.Neutral;
 using UnityEngine;
-using static TOHE.Options;
-using static TOHE.Translator;
+using static TOHI.Options;
+using static TOHI.Translator;
 
-namespace TOHE.Roles.Crewmate;
+namespace TOHI.Roles.Crewmate;
 
 internal class Alchemist : RoleBase
 {

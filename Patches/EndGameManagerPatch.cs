@@ -1,10 +1,10 @@
 using InnerNet;
 using TMPro;
-using TOHE.Roles.Core.DraftAssign;
+using TOHI.Roles.Core.DraftAssign;
 using UnityEngine;
-using static TOHE.Translator;
+using static TOHI.Translator;
 
-namespace TOHE.Patches;
+namespace TOHI.Patches;
 
 [HarmonyPatch(typeof(EndGameManager), nameof(EndGameManager.ShowButtons))]
 public class EndGameManagerPatch

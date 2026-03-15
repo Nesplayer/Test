@@ -1,10 +1,10 @@
 using AmongUs.GameOptions;
 using System;
-using TOHE.Roles.Crewmate;
-using TOHE.Roles.Impostor;
-using TOHE.Roles.Neutral;
+using TOHI.Roles.Crewmate;
+using TOHI.Roles.Impostor;
+using TOHI.Roles.Neutral;
 
-namespace TOHE.Modules;
+namespace TOHI.Modules;
 
 public class MeetingTimeManager
 {

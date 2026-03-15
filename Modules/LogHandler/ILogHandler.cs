@@ -1,6 +1,6 @@
 using System;
 
-namespace TOHE.Modules;
+namespace TOHI.Modules;
 
 public interface ILogHandler
 {

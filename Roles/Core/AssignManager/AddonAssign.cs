@@ -1,8 +1,8 @@
 using System;
-using TOHE.Roles.AddOns.Common;
-using TOHE.Roles.AddOns.Impostor;
+using TOHI.Roles.AddOns.Common;
+using TOHI.Roles.AddOns.Impostor;
 
-namespace TOHE.Roles.Core.AssignManager;
+namespace TOHI.Roles.Core.AssignManager;
 
 public static class AddonAssign
 {

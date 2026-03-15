@@ -1,10 +1,10 @@
 using AmongUs.GameOptions;
-using TOHE.Roles.AddOns.Crewmate;
-using TOHE.Roles.Double;
-using TOHE.Roles.Impostor;
-using static TOHE.Options;
+using TOHI.Roles.AddOns.Crewmate;
+using TOHI.Roles.Double;
+using TOHI.Roles.Impostor;
+using static TOHI.Options;
 
-namespace TOHE.Roles.AddOns.Impostor;
+namespace TOHI.Roles.AddOns.Impostor;
 
 public static class Madmate
 {

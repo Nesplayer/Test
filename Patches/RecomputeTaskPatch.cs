@@ -1,4 +1,4 @@
-namespace TOHE;
+namespace TOHI;
 
 [HarmonyPatch(typeof(GameData), nameof(GameData.RecomputeTaskCounts))]
 class CustomTaskCountsPatch

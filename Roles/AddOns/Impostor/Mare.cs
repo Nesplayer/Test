@@ -1,7 +1,7 @@
 //using System.Linq;
-using static TOHE.Options;
+using static TOHI.Options;
 
-namespace TOHE.Roles.AddOns.Impostor;
+namespace TOHI.Roles.AddOns.Impostor;
 
 public class Mare : IAddon
 {

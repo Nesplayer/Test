@@ -1,14 +1,14 @@
 using Hazel;
 using System.Text;
-using TOHE.Modules;
-using TOHE.Modules.Rpc;
-using TOHE.Roles.Core;
+using TOHI.Modules;
+using TOHI.Modules.Rpc;
+using TOHI.Roles.Core;
 using UnityEngine;
-using static TOHE.Options;
-using static TOHE.Translator;
-using static TOHE.Utils;
+using static TOHI.Options;
+using static TOHI.Translator;
+using static TOHI.Utils;
 
-namespace TOHE.Roles.Neutral;
+namespace TOHI.Roles.Neutral;
 internal class Pixie : RoleBase
 {
     //===========================SETUP================================\\

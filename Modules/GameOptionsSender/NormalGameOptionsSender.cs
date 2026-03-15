@@ -1,7 +1,7 @@
 using AmongUs.GameOptions;
 using System;
 
-namespace TOHE.Modules;
+namespace TOHI.Modules;
 
 public class NormalGameOptionsSender : GameOptionsSender
 {

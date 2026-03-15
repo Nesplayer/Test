@@ -1,10 +1,10 @@
-using TOHE.Modules;
-using TOHE.Roles.Core;
+using TOHI.Modules;
+using TOHI.Roles.Core;
 using UnityEngine;
-using static TOHE.Options;
-using static TOHE.Translator;
+using static TOHI.Options;
+using static TOHI.Translator;
 
-namespace TOHE.Roles.Crewmate;
+namespace TOHI.Roles.Crewmate;
 
 internal class ChiefOfPolice : RoleBase
 {

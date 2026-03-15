@@ -1,10 +1,10 @@
 using AmongUs.GameOptions;
-using TOHE.Roles.AddOns.Common;
-using static TOHE.Options;
-using static TOHE.Translator;
-using static TOHE.Utils;
+using TOHI.Roles.AddOns.Common;
+using static TOHI.Options;
+using static TOHI.Translator;
+using static TOHI.Utils;
 
-namespace TOHE.Roles.Impostor;
+namespace TOHI.Roles.Impostor;
 
 internal class Dazzler : RoleBase
 {

@@ -1,11 +1,11 @@
 using AmongUs.GameOptions;
-using TOHE.Roles.Core;
-using TOHE.Roles.Coven;
+using TOHI.Roles.Core;
+using TOHI.Roles.Coven;
 using UnityEngine;
-using static TOHE.Options;
-using static TOHE.Translator;
+using static TOHI.Options;
+using static TOHI.Translator;
 
-namespace TOHE.Roles.Crewmate;
+namespace TOHI.Roles.Crewmate;
 
 internal class Witness : RoleBase
 {

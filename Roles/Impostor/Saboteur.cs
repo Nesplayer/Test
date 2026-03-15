@@ -1,6 +1,6 @@
-using static TOHE.Utils;
+using static TOHI.Utils;
 
-namespace TOHE.Roles.Impostor;
+namespace TOHI.Roles.Impostor;
 
 internal class Saboteur : RoleBase
 {

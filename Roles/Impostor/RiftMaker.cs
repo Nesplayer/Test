@@ -1,12 +1,12 @@
 using AmongUs.GameOptions;
 using Hazel;
-using TOHE.Modules;
-using TOHE.Modules.Rpc;
-using TOHE.Roles.Neutral;
+using TOHI.Modules;
+using TOHI.Modules.Rpc;
+using TOHI.Roles.Neutral;
 using UnityEngine;
-using static TOHE.Translator;
+using static TOHI.Translator;
 
-namespace TOHE.Roles.Impostor;
+namespace TOHI.Roles.Impostor;
 
 internal class RiftMaker : RoleBase
 {

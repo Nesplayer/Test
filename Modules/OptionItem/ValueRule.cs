@@ -1,6 +1,6 @@
 using System;
 
-namespace TOHE;
+namespace TOHI;
 
 public abstract class ValueRule<T>(T minValue, T maxValue, T step)
 {

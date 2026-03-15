@@ -1,10 +1,10 @@
 using AmongUs.GameOptions;
 using Hazel;
-using TOHE.Roles.AddOns.Common;
-using TOHE.Roles.Core;
-using TOHE.Roles.Impostor;
+using TOHI.Roles.AddOns.Common;
+using TOHI.Roles.Core;
+using TOHI.Roles.Impostor;
 
-namespace TOHE;
+namespace TOHI;
 
 //ÕÅé×Çâ
 //https://github.com/Koke1024/Town-Of-Moss/blob/main/TownOfMoss/Patches/MeltDownBoost.cs

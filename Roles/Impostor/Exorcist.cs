@@ -1,13 +1,13 @@
 using Hazel;
 using TMPro;
-using TOHE.Modules;
-using TOHE.Modules.Rpc;
-using TOHE.Patches;
-using TOHE.Roles.Core;
+using TOHI.Modules;
+using TOHI.Modules.Rpc;
+using TOHI.Patches;
+using TOHI.Roles.Core;
 using UnityEngine;
-using static TOHE.Translator;
+using static TOHI.Translator;
 
-namespace TOHE.Roles.Impostor;
+namespace TOHI.Roles.Impostor;
 
 internal class Exorcist : RoleBase
 {

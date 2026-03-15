@@ -1,10 +1,10 @@
-using TOHE.Roles.Core;
+using TOHI.Roles.Core;
 using UnityEngine;
-using static TOHE.Options;
-using static TOHE.Translator;
-using static TOHE.Utils;
+using static TOHI.Options;
+using static TOHI.Translator;
+using static TOHI.Utils;
 
-namespace TOHE.Roles.Impostor;
+namespace TOHI.Roles.Impostor;
 
 internal class YinYanger : RoleBase
 {

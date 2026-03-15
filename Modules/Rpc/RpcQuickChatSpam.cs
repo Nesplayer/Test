@@ -3,10 +3,10 @@ using AmongUs.QuickChat;
 using Hazel;
 using Il2CppSystem.Linq;
 using System;
-using static TOHE.Options;
-using static TOHE.Translator;
+using static TOHI.Options;
+using static TOHI.Translator;
 
-namespace TOHE.Modules.Rpc
+namespace TOHI.Modules.Rpc
 {
     class RpcQuickChatSpam : CustomModdedData
     {

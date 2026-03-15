@@ -1,8 +1,8 @@
 using Il2CppInterop.Runtime.InteropTypes.Arrays;
 using UnityEngine;
-using static TOHE.Options;
+using static TOHI.Options;
 
-namespace TOHE.Roles.AddOns.Crewmate;
+namespace TOHI.Roles.AddOns.Crewmate;
 
 public class Workhorse : IAddon
 {

@@ -1,14 +1,14 @@
 using AmongUs.GameOptions;
 using System.Data;
 using System.Text;
-using TOHE.Roles.AddOns.Common;
-using TOHE.Roles.Core;
-using TOHE.Roles.Neutral;
-using static TOHE.Options;
-using static TOHE.Translator;
-using static TOHE.Utils;
+using TOHI.Roles.AddOns.Common;
+using TOHI.Roles.Core;
+using TOHI.Roles.Neutral;
+using static TOHI.Options;
+using static TOHI.Translator;
+using static TOHI.Utils;
 
-namespace TOHE.Roles.Impostor;
+namespace TOHI.Roles.Impostor;
 
 internal class Deathpact : RoleBase
 {
@@ -239,7 +239,7 @@ internal class Deathpact : RoleBase
         {
             foreach (var otherPlayerInPact in deathpact.Value.Where(a => a.PlayerId != seer.PlayerId).ToArray())
             {
-                arrows.Append(ColorString(GetRoleColor(CustomRoles.CrewmateTOHE), TargetArrow.GetArrows(seer, otherPlayerInPact.PlayerId)));
+                arrows.Append(ColorString(GetRoleColor(CustomRoles.CrewmateTOHI), TargetArrow.GetArrows(seer, otherPlayerInPact.PlayerId)));
             }
         }
 

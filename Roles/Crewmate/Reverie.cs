@@ -1,8 +1,8 @@
 using AmongUs.GameOptions;
 using System;
-using static TOHE.Options;
+using static TOHI.Options;
 
-namespace TOHE.Roles.Crewmate;
+namespace TOHI.Roles.Crewmate;
 
 internal class Reverie : RoleBase
 {

@@ -2,19 +2,19 @@ using AmongUs.GameOptions;
 using BepInEx.Unity.IL2CPP.Utils.Collections;
 using Hazel;
 using System.Collections;
-using TOHE.Modules;
-using TOHE.Modules.Rpc;
-using TOHE.Roles.AddOns.Common;
-using TOHE.Roles.AddOns.Crewmate;
-using TOHE.Roles.AddOns.Impostor;
-using TOHE.Roles.Core;
-using TOHE.Roles.Coven;
-using TOHE.Roles.Neutral;
+using TOHI.Modules;
+using TOHI.Modules.Rpc;
+using TOHI.Roles.AddOns.Common;
+using TOHI.Roles.AddOns.Crewmate;
+using TOHI.Roles.AddOns.Impostor;
+using TOHI.Roles.Core;
+using TOHI.Roles.Coven;
+using TOHI.Roles.Neutral;
 using UnityEngine;
-using static TOHE.CustomWinnerHolder;
-using static TOHE.Translator;
+using static TOHI.CustomWinnerHolder;
+using static TOHI.Translator;
 
-namespace TOHE;
+namespace TOHI;
 
 [HarmonyPatch(typeof(GameManager), nameof(GameManager.CheckEndGameViaTasks))]
 class CheckEndGameViaTasksForNormalPatch

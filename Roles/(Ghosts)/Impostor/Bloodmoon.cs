@@ -1,14 +1,14 @@
 using AmongUs.GameOptions;
 using Hazel;
-using TOHE.Modules;
-using TOHE.Modules.Rpc;
-using TOHE.Roles.Core;
-using TOHE.Roles.Double;
-using static TOHE.Options;
-using static TOHE.Translator;
-using static TOHE.Utils;
+using TOHI.Modules;
+using TOHI.Modules.Rpc;
+using TOHI.Roles.Core;
+using TOHI.Roles.Double;
+using static TOHI.Options;
+using static TOHI.Translator;
+using static TOHI.Utils;
 
-namespace TOHE.Roles._Ghosts_.Impostor;
+namespace TOHI.Roles._Ghosts_.Impostor;
 
 internal class Bloodmoon : RoleBase
 {

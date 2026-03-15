@@ -1,10 +1,10 @@
 using AmongUs.GameOptions;
-using TOHE.Roles.Core.AssignManager;
-using TOHE.Roles.Crewmate;
-using static TOHE.Options;
-using static TOHE.Translator;
+using TOHI.Roles.Core.AssignManager;
+using TOHI.Roles.Crewmate;
+using static TOHI.Options;
+using static TOHI.Translator;
 
-namespace TOHE;
+namespace TOHI;
 
 public static class NarcManager
 {
@@ -71,7 +71,7 @@ public static class NarcManager
             {
                 if (RoleAssign.SetRoles.ContainsValue(improle)) continue;
                 //if (improle.IsMadmate() && !MadmateCanBeNarc.GetBool()) continue;
-                if (improle is CustomRoles.PhantomTOHE) continue;
+                if (improle is CustomRoles.PhantomTOHI) continue;
                 RolesToSelect.Add(improle);
             }
 

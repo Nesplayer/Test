@@ -1,7 +1,7 @@
 using AmongUs.InnerNet.GameDataMessages;
-using TOHE.Modules.Rpc;
+using TOHI.Modules.Rpc;
 
-namespace TOHE.Modules;
+namespace TOHI.Modules;
 
 public static class OutfitManager
 {

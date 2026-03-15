@@ -1,17 +1,17 @@
 using Hazel;
-using TOHE.Modules;
-using TOHE.Modules.Rpc;
-using TOHE.Roles.AddOns;
-using TOHE.Roles.AddOns.Common;
-using TOHE.Roles.Crewmate;
-using TOHE.Roles.Double;
-using TOHE.Roles.Impostor;
-using TOHE.Roles.Neutral;
-using static TOHE.Options;
-using static TOHE.Translator;
-using static TOHE.Utils;
+using TOHI.Modules;
+using TOHI.Modules.Rpc;
+using TOHI.Roles.AddOns;
+using TOHI.Roles.AddOns.Common;
+using TOHI.Roles.Crewmate;
+using TOHI.Roles.Double;
+using TOHI.Roles.Impostor;
+using TOHI.Roles.Neutral;
+using static TOHI.Options;
+using static TOHI.Translator;
+using static TOHI.Utils;
 
-namespace TOHE.Roles.Coven;
+namespace TOHI.Roles.Coven;
 
 internal class MoonDancer : CovenManager
 {

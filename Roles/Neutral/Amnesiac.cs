@@ -1,11 +1,11 @@
 using AmongUs.GameOptions;
-using TOHE.Roles.Core.AssignManager;
+using TOHI.Roles.Core.AssignManager;
 using UnityEngine;
-using static TOHE.Options;
-using static TOHE.Roles.Core.CustomRoleManager;
-using static TOHE.Translator;
+using static TOHI.Options;
+using static TOHI.Roles.Core.CustomRoleManager;
+using static TOHI.Translator;
 
-namespace TOHE.Roles.Neutral;
+namespace TOHI.Roles.Neutral;
 
 internal class Amnesiac : RoleBase
 {

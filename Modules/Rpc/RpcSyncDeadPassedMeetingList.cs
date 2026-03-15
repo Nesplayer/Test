@@ -1,6 +1,6 @@
 using Hazel;
-using TOHE;
-using TOHE.Modules.Rpc;
+using TOHI;
+using TOHI.Modules.Rpc;
 
 class RpcSyncDeadPassedMeetingList : BaseModdedRpc
 {

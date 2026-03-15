@@ -3,11 +3,11 @@ using AmongUs.InnerNet.GameDataMessages;
 using Hazel;
 using System;
 using System.Runtime.CompilerServices;
-using TOHE.Modules;
-using TOHE.Modules.Rpc;
-using TOHE.Roles.Core;
+using TOHI.Modules;
+using TOHI.Modules.Rpc;
+using TOHI.Roles.Core;
 
-namespace TOHE;
+namespace TOHI;
 
 public static class AntiBlackout
 {

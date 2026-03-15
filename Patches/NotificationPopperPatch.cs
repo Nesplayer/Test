@@ -1,7 +1,7 @@
-using TOHE.Modules.Rpc;
+using TOHI.Modules.Rpc;
 using UnityEngine;
 
-namespace TOHE.Patches;
+namespace TOHI.Patches;
 
 [HarmonyPatch(typeof(NotificationPopper), nameof(NotificationPopper.Awake))]
 public class NotificationPopperAwakePatch

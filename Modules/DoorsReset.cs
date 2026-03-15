@@ -1,4 +1,4 @@
-namespace TOHE.Modules;
+namespace TOHI.Modules;
 
 public static class DoorsReset
 {

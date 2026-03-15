@@ -1,9 +1,9 @@
 using Hazel;
-using TOHE.Modules.Rpc;
-using TOHE.Roles.Neutral;
-using static TOHE.Options;
+using TOHI.Modules.Rpc;
+using TOHI.Roles.Neutral;
+using static TOHI.Options;
 
-namespace TOHE.Roles.AddOns.Common;
+namespace TOHI.Roles.AddOns.Common;
 
 public class Lovers : IAddon
 {

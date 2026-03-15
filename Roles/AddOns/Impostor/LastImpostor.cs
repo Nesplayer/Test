@@ -1,6 +1,6 @@
-using TOHE.Roles.Core;
+using TOHI.Roles.Core;
 
-namespace TOHE.Roles.AddOns.Impostor;
+namespace TOHI.Roles.AddOns.Impostor;
 
 public class LastImpostor : IAddon
 {

@@ -1,7 +1,7 @@
 using Hazel;
-using TOHE.Modules.Rpc;
+using TOHI.Modules.Rpc;
 
-namespace TOHE.Roles.Impostor;
+namespace TOHI.Roles.Impostor;
 
 // Thanks： https://github.com/Yumenopai/TownOfHost_Y
 internal class Greedy : RoleBase

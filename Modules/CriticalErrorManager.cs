@@ -1,9 +1,9 @@
 using Hazel;
-using TOHE.Modules.Rpc;
-using TOHE.Patches;
-using static TOHE.Translator;
+using TOHI.Modules.Rpc;
+using TOHI.Patches;
+using static TOHI.Translator;
 
-namespace TOHE.Modules;
+namespace TOHI.Modules;
 
 public static class CriticalErrorManager
 {

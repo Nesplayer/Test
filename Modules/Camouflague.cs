@@ -1,8 +1,8 @@
 using AmongUs.Data;
-using TOHE.Modules;
-using TOHE.Roles.Impostor;
+using TOHI.Modules;
+using TOHI.Roles.Impostor;
 
-namespace TOHE;
+namespace TOHI;
 
 static class PlayerOutfitExtension
 {

@@ -2,13 +2,13 @@ using Hazel;
 using System;
 using System.Security.Cryptography;
 using System.Text;
-using TOHE.Modules.Rpc;
-using TOHE.Patches;
-using TOHE.Roles.Impostor;
-using static TOHE.Options;
-using static TOHE.Translator;
+using TOHI.Modules.Rpc;
+using TOHI.Patches;
+using TOHI.Roles.Impostor;
+using static TOHI.Options;
+using static TOHI.Translator;
 
-namespace TOHE.Modules.ChatManager
+namespace TOHI.Modules.ChatManager
 {
     public class ChatManager
     {

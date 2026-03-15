@@ -22,7 +22,7 @@
 
 using System;
 
-namespace TOHE;
+namespace TOHI;
 
 public class MersenneTwister : IRandom
 {

@@ -1,10 +1,10 @@
 using Hazel;
-using TOHE.Modules.Rpc;
-using TOHE.Roles.Core;
-using static TOHE.Translator;
-using static TOHE.Utils;
+using TOHI.Modules.Rpc;
+using TOHI.Roles.Core;
+using static TOHI.Translator;
+using static TOHI.Utils;
 
-namespace TOHE.Roles.Double;
+namespace TOHI.Roles.Double;
 
 internal class Mini : RoleBase
 {

@@ -1,15 +1,15 @@
 using Hazel;
 using System;
 using System.Text.RegularExpressions;
-using TOHE.Modules.ChatManager;
-using TOHE.Patches;
-using TOHE.Roles.Crewmate;
+using TOHI.Modules.ChatManager;
+using TOHI.Patches;
+using TOHI.Roles.Crewmate;
 using UnityEngine;
-using static TOHE.Options;
-using static TOHE.Translator;
-using static TOHE.Utils;
+using static TOHI.Options;
+using static TOHI.Translator;
+using static TOHI.Utils;
 
-namespace TOHE.Roles.Coven;
+namespace TOHI.Roles.Coven;
 
 internal class Ritualist : CovenManager
 {

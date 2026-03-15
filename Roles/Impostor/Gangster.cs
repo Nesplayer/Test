@@ -1,12 +1,12 @@
-using TOHE.Modules;
-using TOHE.Roles.AddOns.Crewmate;
-using TOHE.Roles.Core;
-using TOHE.Roles.Crewmate;
-using TOHE.Roles.Double;
+using TOHI.Modules;
+using TOHI.Roles.AddOns.Crewmate;
+using TOHI.Roles.Core;
+using TOHI.Roles.Crewmate;
+using TOHI.Roles.Double;
 using UnityEngine;
-using static TOHE.Translator;
+using static TOHI.Translator;
 
-namespace TOHE.Roles.Impostor;
+namespace TOHI.Roles.Impostor;
 
 internal class Gangster : RoleBase
 {

@@ -1,6 +1,6 @@
 using UnityEngine;
 
-namespace TOHE;
+namespace TOHI;
 
 public class FallFromLadder
 {

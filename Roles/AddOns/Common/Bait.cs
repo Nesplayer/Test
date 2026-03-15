@@ -1,9 +1,9 @@
 using System;
-using TOHE.Modules;
-using static TOHE.Options;
-using static TOHE.Translator;
+using TOHI.Modules;
+using static TOHI.Options;
+using static TOHI.Translator;
 
-namespace TOHE.Roles.AddOns.Common;
+namespace TOHI.Roles.AddOns.Common;
 
 public class Bait : IAddon
 {

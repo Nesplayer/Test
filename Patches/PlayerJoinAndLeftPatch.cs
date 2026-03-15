@@ -5,17 +5,17 @@ using Hazel;
 using InnerNet;
 using System;
 using System.Text.RegularExpressions;
-using TOHE.Modules;
-using TOHE.Modules.Rpc;
-using TOHE.Patches;
-using TOHE.Roles.AddOns.Common;
-using TOHE.Roles.Core.AssignManager;
-using TOHE.Roles.Crewmate;
-using TOHE.Roles.Neutral;
+using TOHI.Modules;
+using TOHI.Modules.Rpc;
+using TOHI.Patches;
+using TOHI.Roles.AddOns.Common;
+using TOHI.Roles.Core.AssignManager;
+using TOHI.Roles.Crewmate;
+using TOHI.Roles.Neutral;
 using UnityEngine;
-using static TOHE.Translator;
+using static TOHI.Translator;
 
-namespace TOHE;
+namespace TOHI;
 
 [HarmonyPatch(typeof(AmongUsClient), nameof(AmongUsClient.OnGameJoined))]
 internal static class OnGameJoinedPatch
@@ -88,8 +88,8 @@ internal static class OnGameJoinedPatch
                     if (AURoleOptions.GuardianAngelCooldown == 0f)
                         AURoleOptions.GuardianAngelCooldown = Main.LastGuardianAngelCooldown.Value;
 
-                    // If custom Gamemode is HideNSeekTOHE in normal game, set Standard
-                    if (Options.CurrentGameMode == CustomGameMode.HidenSeekTOHE)
+                    // If custom Gamemode is HideNSeekTOHI in normal game, set Standard
+                    if (Options.CurrentGameMode == CustomGameMode.HidenSeekTOHI)
                     {
                         // Select Standard
                         Options.GameMode.SetValue(0);
@@ -100,10 +100,10 @@ internal static class OnGameJoinedPatch
                 case GameModes.HideNSeek:
                     Logger.Info(" Is Hide & Seek", "Game Mode");
 
-                    // If custom Gamemode is Standard/FFA/Speedrun in H&S game, set HideNSeekTOHE
-                    if (Options.CurrentGameMode != CustomGameMode.HidenSeekTOHE)
+                    // If custom Gamemode is Standard/FFA/Speedrun in H&S game, set HideNSeekTOHI
+                    if (Options.CurrentGameMode != CustomGameMode.HidenSeekTOHI)
                     {
-                        // Select HideNSeekTOHE
+                        // Select HideNSeekTOHI
                         Options.GameMode.SetValue(3);
                     }
                     break;

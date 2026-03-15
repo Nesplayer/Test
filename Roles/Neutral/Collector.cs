@@ -1,9 +1,9 @@
 using System.Text;
-using TOHE.Modules;
-using TOHE.Roles.Core;
+using TOHI.Modules;
+using TOHI.Roles.Core;
 using UnityEngine;
 
-namespace TOHE.Roles.Neutral;
+namespace TOHI.Roles.Neutral;
 
 internal class Collector : RoleBase
 {

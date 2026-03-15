@@ -2,12 +2,12 @@ using AmongUs.GameOptions;
 using Hazel;
 using System;
 using System.Text;
-using TOHE.Modules.Rpc;
-using TOHE.Roles.AddOns.Common;
-using TOHE.Roles.Core;
-using static TOHE.Options;
+using TOHI.Modules.Rpc;
+using TOHI.Roles.AddOns.Common;
+using TOHI.Roles.Core;
+using static TOHI.Options;
 
-namespace TOHE.Roles.Impostor;
+namespace TOHI.Roles.Impostor;
 
 internal class Wildling : RoleBase
 {

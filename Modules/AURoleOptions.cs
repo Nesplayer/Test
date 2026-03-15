@@ -1,6 +1,6 @@
 using AmongUs.GameOptions;
 
-namespace TOHE;
+namespace TOHI;
 
 public static class AURoleOptions
 {

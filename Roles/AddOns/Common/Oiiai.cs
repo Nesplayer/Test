@@ -1,11 +1,11 @@
-using TOHE.Modules;
-using TOHE.Roles.Core;
-using TOHE.Roles.Crewmate;
-using TOHE.Roles.Impostor;
-using static TOHE.Options;
-using static TOHE.Translator;
+using TOHI.Modules;
+using TOHI.Roles.Core;
+using TOHI.Roles.Crewmate;
+using TOHI.Roles.Impostor;
+using static TOHI.Options;
+using static TOHI.Translator;
 
-namespace TOHE.Roles.AddOns.Common;
+namespace TOHI.Roles.AddOns.Common;
 
 public class Oiiai : IAddon
 {

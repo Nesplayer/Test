@@ -1,10 +1,10 @@
 using Hazel;
 using System;
-using TOHE.Roles.Core;
-using TOHE.Roles.Impostor;
+using TOHI.Roles.Core;
+using TOHI.Roles.Impostor;
 using UnityEngine;
 
-namespace TOHE;
+namespace TOHI;
 
 // Thanks: https://github.com/tukasa0001/TownOfHost/blob/main/Patches/RandomSpawnPatch.cs
 class RandomSpawn

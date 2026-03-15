@@ -1,10 +1,10 @@
-using TOHE.Roles.Crewmate;
-using TOHE.Roles.Double;
-using TOHE.Roles.Neutral;
-using static TOHE.Options;
+using TOHI.Roles.Crewmate;
+using TOHI.Roles.Double;
+using TOHI.Roles.Neutral;
+using static TOHI.Options;
 
 
-namespace TOHE.Roles.AddOns.Common;
+namespace TOHI.Roles.AddOns.Common;
 
 public class Avanger : IAddon
 {

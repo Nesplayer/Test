@@ -1,7 +1,7 @@
-using TOHE.Modules;
-using static TOHE.Options;
+using TOHI.Modules;
+using static TOHI.Options;
 
-namespace TOHE.Roles.Impostor;
+namespace TOHI.Roles.Impostor;
 
 internal class Instigator : RoleBase
 {

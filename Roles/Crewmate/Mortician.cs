@@ -1,10 +1,10 @@
-using TOHE.Roles.Core;
+using TOHI.Roles.Core;
 using UnityEngine;
-using static TOHE.MeetingHudStartPatch;
-using static TOHE.Options;
-using static TOHE.Translator;
+using static TOHI.MeetingHudStartPatch;
+using static TOHI.Options;
+using static TOHI.Translator;
 
-namespace TOHE.Roles.Crewmate;
+namespace TOHI.Roles.Crewmate;
 internal class Mortician : RoleBase
 {
     //===========================SETUP================================\\

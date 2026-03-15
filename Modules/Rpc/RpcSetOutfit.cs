@@ -1,7 +1,7 @@
 using AmongUs.InnerNet.GameDataMessages;
 using Hazel;
 
-namespace TOHE.Modules.Rpc
+namespace TOHI.Modules.Rpc
 {
     public class RpcSetOutfit : CustomModdedData
     {

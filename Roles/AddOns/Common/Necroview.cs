@@ -1,7 +1,7 @@
-using TOHE.Roles.Neutral;
-using static TOHE.Options;
+using TOHI.Roles.Neutral;
+using static TOHI.Options;
 
-namespace TOHE.Roles.AddOns.Common;
+namespace TOHI.Roles.AddOns.Common;
 
 public class Necroview : IAddon
 {

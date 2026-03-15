@@ -1,4 +1,4 @@
-namespace TOHE;
+namespace TOHI;
 
 [HarmonyPatch(typeof(RoleOptionSetting), nameof(RoleOptionSetting.UpdateValuesAndText))]
 class ChanceChangePatch

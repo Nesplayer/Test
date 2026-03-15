@@ -1,13 +1,13 @@
-using TOHE.Modules;
-using TOHE.Roles.AddOns.Crewmate;
-using TOHE.Roles.Core;
-using TOHE.Roles.Crewmate;
-using TOHE.Roles.Double;
+using TOHI.Modules;
+using TOHI.Roles.AddOns.Crewmate;
+using TOHI.Roles.Core;
+using TOHI.Roles.Crewmate;
+using TOHI.Roles.Double;
 using UnityEngine;
-using static TOHE.Options;
-using static TOHE.Translator;
+using static TOHI.Options;
+using static TOHI.Translator;
 
-namespace TOHE.Roles.Neutral;
+namespace TOHI.Roles.Neutral;
 
 internal class Cultist : RoleBase
 {

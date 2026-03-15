@@ -1,16 +1,16 @@
 using AmongUs.GameOptions;
 using Hazel;
-using TOHE.Modules;
-using TOHE.Modules.Rpc;
-using TOHE.Roles.Core;
-using TOHE.Roles.AddOns.Impostor;
-using static TOHE.Options;
-using static TOHE.Translator;
-using TOHE.Roles.Coven;
-using TOHE.Roles.Crewmate;
-using TOHE.Roles.AddOns.Common;
+using TOHI.Modules;
+using TOHI.Modules.Rpc;
+using TOHI.Roles.Core;
+using TOHI.Roles.AddOns.Impostor;
+using static TOHI.Options;
+using static TOHI.Translator;
+using TOHI.Roles.Coven;
+using TOHI.Roles.Crewmate;
+using TOHI.Roles.AddOns.Common;
 
-namespace TOHE.Roles.Neutral;
+namespace TOHI.Roles.Neutral;
 
 internal class Lich : RoleBase
 {

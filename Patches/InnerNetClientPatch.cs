@@ -2,9 +2,9 @@ using System;
 using AmongUs.GameOptions;
 using Hazel;
 using InnerNet;
-using TOHE.Modules;
+using TOHI.Modules;
 
-namespace TOHE.Patches;
+namespace TOHI.Patches;
 
 [Obfuscation(Exclude = true)]
 public enum GameDataTag : byte

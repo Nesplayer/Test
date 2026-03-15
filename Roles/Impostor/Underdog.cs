@@ -1,4 +1,4 @@
-namespace TOHE.Roles.Impostor;
+namespace TOHI.Roles.Impostor;
 
 internal class Underdog : RoleBase
 {

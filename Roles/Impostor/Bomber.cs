@@ -1,9 +1,9 @@
 using AmongUs.GameOptions;
-using TOHE.Modules;
-using TOHE.Roles.Crewmate;
+using TOHI.Modules;
+using TOHI.Roles.Crewmate;
 using UnityEngine;
 
-namespace TOHE.Roles.Impostor;
+namespace TOHI.Roles.Impostor;
 
 internal class Bomber : RoleBase
 {

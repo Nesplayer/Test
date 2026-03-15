@@ -1,6 +1,6 @@
 using System;
 
-namespace TOHE;
+namespace TOHI;
 
 [HarmonyPatch(typeof(HashRandom))]
 class HashRandomPatch

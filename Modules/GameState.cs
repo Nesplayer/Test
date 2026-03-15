@@ -1,15 +1,15 @@
 using AmongUs.GameOptions;
 using System;
-using TOHE.Modules;
-using TOHE.Modules.Rpc;
-using TOHE.Roles.AddOns.Impostor;
-using TOHE.Roles.Core;
-using TOHE.Roles.Impostor;
-using TOHE.Roles.Neutral;
+using TOHI.Modules;
+using TOHI.Modules.Rpc;
+using TOHI.Roles.AddOns.Impostor;
+using TOHI.Roles.Core;
+using TOHI.Roles.Impostor;
+using TOHI.Roles.Neutral;
 using UnityEngine;
-using static TOHE.Utils;
+using static TOHI.Utils;
 
-namespace TOHE;
+namespace TOHI;
 
 public class PlayerState(byte playerId)
 {
@@ -514,7 +514,7 @@ public class PlayerState(byte playerId)
         Fall,
         Exorcised,
 
-        // TOHE
+        // TOHI
         Gambled,
         Eaten,
         Sacrifice,

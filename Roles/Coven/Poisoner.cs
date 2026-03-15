@@ -1,9 +1,9 @@
-using TOHE.Roles.AddOns.Common;
+using TOHI.Roles.AddOns.Common;
 using UnityEngine;
-using static TOHE.Translator;
-using static TOHE.Utils;
+using static TOHI.Translator;
+using static TOHI.Utils;
 
-namespace TOHE.Roles.Coven;
+namespace TOHI.Roles.Coven;
 
 internal class Poisoner : CovenManager
 {

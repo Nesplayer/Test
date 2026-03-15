@@ -1,12 +1,12 @@
 using Hazel;
-using TOHE.Modules;
-using TOHE.Modules.ChatManager;
-using TOHE.Modules.Rpc;
-using TOHE.Patches;
-using static TOHE.Options;
-using static TOHE.Translator;
+using TOHI.Modules;
+using TOHI.Modules.ChatManager;
+using TOHI.Modules.Rpc;
+using TOHI.Patches;
+using static TOHI.Options;
+using static TOHI.Translator;
 
-namespace TOHE.Roles.Crewmate;
+namespace TOHI.Roles.Crewmate;
 
 internal class President : RoleBase
 {

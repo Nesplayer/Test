@@ -1,10 +1,10 @@
 using AmongUs.GameOptions;
-using TOHE.Modules;
-using TOHE.Roles.Core;
-using TOHE.Roles.Impostor;
-using static TOHE.Options;
+using TOHI.Modules;
+using TOHI.Roles.Core;
+using TOHI.Roles.Impostor;
+using static TOHI.Options;
 
-namespace TOHE.Roles.Neutral;
+namespace TOHI.Roles.Neutral;
 
 internal class Doppelganger : RoleBase
 {

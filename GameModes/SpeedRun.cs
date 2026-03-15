@@ -1,13 +1,13 @@
 using AmongUs.GameOptions;
 using Hazel;
 using System.Text;
-using TOHE.Modules.Rpc;
-using TOHE.Roles.Core;
+using TOHI.Modules.Rpc;
+using TOHI.Roles.Core;
 using UnityEngine;
-using static TOHE.Translator;
-using static TOHE.Utils;
+using static TOHI.Translator;
+using static TOHI.Utils;
 
-namespace TOHE;
+namespace TOHI;
 
 public static class SpeedRun
 {

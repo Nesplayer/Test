@@ -1,4 +1,4 @@
-namespace TOHE.Patches;
+namespace TOHI.Patches;
 
 [HarmonyPatch(typeof(DeconSystem), nameof(DeconSystem.UpdateSystem))]
 public static class DeconSystemUpdateSystemPatch

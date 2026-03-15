@@ -2,9 +2,9 @@ using AmongUs.GameOptions;
 using InnerNet;
 using TMPro;
 using UnityEngine;
-using static TOHE.Translator;
+using static TOHI.Translator;
 
-namespace TOHE.Modules
+namespace TOHI.Modules
 {
     public static class RehostManager
     {

@@ -1,17 +1,17 @@
 using Hazel;
 using System;
 using System.Text.RegularExpressions;
-using TOHE.Modules;
-using TOHE.Modules.ChatManager;
-using TOHE.Modules.Rpc;
-using TOHE.Roles.Core;
-using TOHE.Roles.Coven;
-using TOHE.Roles.Crewmate;
-using TOHE.Roles.Double;
+using TOHI.Modules;
+using TOHI.Modules.ChatManager;
+using TOHI.Modules.Rpc;
+using TOHI.Roles.Core;
+using TOHI.Roles.Coven;
+using TOHI.Roles.Crewmate;
+using TOHI.Roles.Double;
 using UnityEngine;
-using static TOHE.Translator;
+using static TOHI.Translator;
 
-namespace TOHE.Roles.Impostor;
+namespace TOHI.Roles.Impostor;
 
 internal class Councillor : RoleBase
 {

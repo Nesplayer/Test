@@ -1,18 +1,18 @@
 using Hazel;
 using System;
 using System.Text.RegularExpressions;
-using TOHE.Modules;
-using TOHE.Modules.ChatManager;
-using TOHE.Modules.Rpc;
-using TOHE.Patches;
-using TOHE.Roles.Coven;
-using TOHE.Roles.Double;
-using TOHE.Roles.Impostor;
+using TOHI.Modules;
+using TOHI.Modules.ChatManager;
+using TOHI.Modules.Rpc;
+using TOHI.Patches;
+using TOHI.Roles.Coven;
+using TOHI.Roles.Double;
+using TOHI.Roles.Impostor;
 using UnityEngine;
-using static TOHE.Translator;
-using static TOHE.Utils;
+using static TOHI.Translator;
+using static TOHI.Utils;
 
-namespace TOHE.Roles.Crewmate;
+namespace TOHI.Roles.Crewmate;
 
 internal class Judge : RoleBase
 {

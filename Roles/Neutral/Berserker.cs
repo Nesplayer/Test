@@ -1,14 +1,14 @@
 using AmongUs.GameOptions;
 using System.Text;
-using TOHE.Modules;
-using TOHE.Roles.AddOns.Common;
-using TOHE.Roles.Core;
-using TOHE.Roles.Impostor;
+using TOHI.Modules;
+using TOHI.Roles.AddOns.Common;
+using TOHI.Roles.Core;
+using TOHI.Roles.Impostor;
 using UnityEngine;
-using static TOHE.Options;
-using static TOHE.Translator;
+using static TOHI.Options;
+using static TOHI.Translator;
 
-namespace TOHE.Roles.Neutral;
+namespace TOHI.Roles.Neutral;
 
 internal class Berserker : RoleBase
 {

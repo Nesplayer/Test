@@ -1,9 +1,9 @@
 using Hazel;
 using System;
-using TOHE.Modules.Rpc;
+using TOHI.Modules.Rpc;
 using UnityEngine;
 
-namespace TOHE;
+namespace TOHI;
 
 static class TargetArrow
 {

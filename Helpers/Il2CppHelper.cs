@@ -2,7 +2,7 @@ using Il2CppInterop.Runtime.InteropTypes;
 using System;
 using System.Linq.Expressions;
 
-namespace TOHE;
+namespace TOHI;
 
 public static class Il2CppHelper
 {

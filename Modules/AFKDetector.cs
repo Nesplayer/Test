@@ -2,7 +2,7 @@
 using System;
 using UnityEngine;
 
-namespace TOHE.Modules;
+namespace TOHI.Modules;
 
 public static class AFKDetector
 {

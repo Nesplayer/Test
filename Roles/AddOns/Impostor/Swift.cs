@@ -1,7 +1,7 @@
-using TOHE.Roles.AddOns.Common;
-using static TOHE.Options;
+using TOHI.Roles.AddOns.Common;
+using static TOHI.Options;
 
-namespace TOHE.Roles.AddOns.Impostor;
+namespace TOHI.Roles.AddOns.Impostor;
 
 public class Swift : IAddon
 {

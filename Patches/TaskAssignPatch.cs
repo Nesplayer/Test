@@ -2,13 +2,13 @@ using AmongUs.GameOptions;
 using AmongUs.InnerNet.GameDataMessages;
 using Hazel;
 using Il2CppInterop.Runtime.InteropTypes.Arrays;
-using TOHE.Modules.Rpc;
-using TOHE.Roles.AddOns.Crewmate;
-using TOHE.Roles.AddOns.Impostor;
-using TOHE.Roles.Impostor;
-using TOHE.Roles.Neutral;
+using TOHI.Modules.Rpc;
+using TOHI.Roles.AddOns.Crewmate;
+using TOHI.Roles.AddOns.Impostor;
+using TOHI.Roles.Impostor;
+using TOHI.Roles.Neutral;
 
-namespace TOHE;
+namespace TOHI;
 
 class DisableTasks
 {

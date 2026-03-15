@@ -1,6 +1,6 @@
 using System;
 
-namespace TOHE;
+namespace TOHI;
 
 public class HashRandomWrapper : IRandom
 {

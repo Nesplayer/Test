@@ -1,11 +1,11 @@
 using AmongUs.GameOptions;
-using TOHE.Modules;
-using TOHE.Roles.Core;
+using TOHI.Modules;
+using TOHI.Roles.Core;
 using UnityEngine;
-using static TOHE.Options;
-using static TOHE.Translator;
+using static TOHI.Options;
+using static TOHI.Translator;
 
-namespace TOHE.Roles._Ghosts_.Crewmate;
+namespace TOHI.Roles._Ghosts_.Crewmate;
 
 internal class Warden : RoleBase
 {

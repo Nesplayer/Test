@@ -1,10 +1,10 @@
 using AmongUs.Data;
 using AmongUs.GameOptions;
 using System;
-using TOHE.Roles.Core;
-using TOHE.Roles.Neutral;
+using TOHI.Roles.Core;
+using TOHI.Roles.Neutral;
 
-namespace TOHE;
+namespace TOHI;
 
 class ExileControllerWrapUpPatch
 {

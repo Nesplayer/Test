@@ -2,9 +2,9 @@ using AmongUs.GameOptions;
 using Hazel;
 using Il2CppInterop.Runtime.InteropTypes.Arrays;
 using Il2CppSystem;
-using TOHE.Modules.Rpc;
+using TOHI.Modules.Rpc;
 
-namespace TOHE.Modules;
+namespace TOHI.Modules;
 
 public abstract class GameOptionsSender
 {

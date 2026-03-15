@@ -7,21 +7,21 @@ using System.IO;
 using System.Runtime.CompilerServices;
 using System.Text;
 using System.Text.RegularExpressions;
-using TOHE.Modules;
-using TOHE.Modules.ChatManager;
-using TOHE.Modules.Rpc;
-using TOHE.Roles.Core;
-using TOHE.Roles.Core.AssignManager;
-using TOHE.Roles.Core.DraftAssign;
-using TOHE.Roles.Coven;
-using TOHE.Roles.Crewmate;
-using TOHE.Roles.Impostor;
-using TOHE.Roles.Neutral;
+using TOHI.Modules;
+using TOHI.Modules.ChatManager;
+using TOHI.Modules.Rpc;
+using TOHI.Roles.Core;
+using TOHI.Roles.Core.AssignManager;
+using TOHI.Roles.Core.DraftAssign;
+using TOHI.Roles.Coven;
+using TOHI.Roles.Crewmate;
+using TOHI.Roles.Impostor;
+using TOHI.Roles.Neutral;
 using UnityEngine;
-using static TOHE.Translator;
+using static TOHI.Translator;
 
 
-namespace TOHE.Patches;
+namespace TOHI.Patches;
 
 internal class Command(string commandKey, string arguments, string description, Command.UsageLevels usageLevel, Command.UsageTimes usageTime, Action<PlayerControl, string, string, string[]> action, bool isCanceled, bool alwaysHidden, string[] argsDescriptions = null, CustomRoles[] requiredRole = null)
 {
@@ -188,7 +188,7 @@ internal class Command(string commandKey, string arguments, string description, 
             }
     }
 
-    public string ToHelpString()
+    public string TOHIlpString()
     {
         var names = GetString(CommandKey).Split("|");
         return $"\n  ○ /{names[0]} {Description}";
@@ -215,15 +215,15 @@ internal class Command(string commandKey, string arguments, string description, 
 internal class ChatCommands
 {
 #if !ANDROID
-    private static readonly string modLogFiles = @"./TOHE-DATA/ModLogs.txt";
-    private static readonly string modTagsFiles = @"./TOHE-DATA/Tags/MOD_TAGS";
-    private static readonly string sponsorTagsFiles = @"./TOHE-DATA/Tags/SPONSOR_TAGS";
-    private static readonly string vipTagsFiles = @"./TOHE-DATA/Tags/VIP_TAGS";
+    private static readonly string modLogFiles = @"./TOHI-DATA/ModLogs.txt";
+    private static readonly string modTagsFiles = @"./TOHI-DATA/Tags/MOD_TAGS";
+    private static readonly string sponsorTagsFiles = @"./TOHI-DATA/Tags/SPONSOR_TAGS";
+    private static readonly string vipTagsFiles = @"./TOHI-DATA/Tags/VIP_TAGS";
 #else
-    private static readonly string modLogFiles = Path.Combine(UnityEngine.Application.persistentDataPath, "TOHE-DATA", "ModLogs.txt");
-    private static readonly string modTagsFiles = Path.Combine(UnityEngine.Application.persistentDataPath, "TOHE-DATA", "MOD_TAGS");
-    private static readonly string sponsorTagsFiles = Path.Combine(UnityEngine.Application.persistentDataPath, "TOHE-DATA", "SPONSOR_TAGS");
-    private static readonly string vipTagsFiles = Path.Combine(UnityEngine.Application.persistentDataPath, "TOHE-DATA", "VIP_TAGS");
+    private static readonly string modLogFiles = Path.Combine(UnityEngine.Application.persistentDataPath, "TOHI-DATA", "ModLogs.txt");
+    private static readonly string modTagsFiles = Path.Combine(UnityEngine.Application.persistentDataPath, "TOHI-DATA", "MOD_TAGS");
+    private static readonly string sponsorTagsFiles = Path.Combine(UnityEngine.Application.persistentDataPath, "TOHI-DATA", "SPONSOR_TAGS");
+    private static readonly string vipTagsFiles = Path.Combine(UnityEngine.Application.persistentDataPath, "TOHI-DATA", "VIP_TAGS");
 #endif
 
     private static readonly Dictionary<char, int> Pollvotes = [];
@@ -706,8 +706,8 @@ internal class ChatCommands
             {
                 CustomRoles setrole = result.GetCustomRoleTeam() switch
                 {
-                    Custom_Team.Impostor => CustomRoles.ImpostorTOHE,
-                    _ => CustomRoles.CrewmateTOHE
+                    Custom_Team.Impostor => CustomRoles.ImpostorTOHI,
+                    _ => CustomRoles.CrewmateTOHI
 
                 };
                 RoleAssign.SetRoles[pid] = setrole;
@@ -1335,10 +1335,6 @@ internal class ChatCommands
             else if (player.FriendCode.GetDevUser().IsDev)
             {
                 Utils.SendMessage(args.Skip(1).Join(delimiter: " "), title: $"<color={Main.ModColor}>{GetString("MessageFromDev")} ~ <size=1.25>{player.GetRealName(clientData: true)}</size></color>");
-            }
-            else if (player.FriendCode.IsDevUser() && !dbConnect.IsBooster(player.FriendCode))
-            {
-                Utils.SendMessage(args.Skip(1).Join(delimiter: " "), title: $"<color=#4bc9b0>{GetString("MessageFromSponsor")} ~ <size=1.25>{player.GetRealName(clientData: true)}</size></color>");
             }
             else if (Utils.IsPlayerModerator(player.FriendCode) || TagManager.CanUseSayCommand(player.FriendCode))
             {
@@ -2661,7 +2657,7 @@ internal class UpdateCharCountPatch
     public static void Postfix(FreeChatInputField __instance)
     {
         int length = __instance.textArea.text.Length;
-        __instance.charCountText.SetText(length <= 0 ? GetString("ThankYouForUsingTOHE") : $"{length}/{__instance.textArea.characterLimit}");
+        __instance.charCountText.SetText(length <= 0 ? GetString("ThankYouForUsingTOHI") : $"{length}/{__instance.textArea.characterLimit}");
         __instance.charCountText.enableWordWrapping = false;
         if (length < (AmongUsClient.Instance.AmHost ? 888 : 444))
             __instance.charCountText.color = Color.black;

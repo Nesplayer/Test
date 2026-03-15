@@ -1,7 +1,7 @@
-using static TOHE.Options;
-using static TOHE.Utils;
+using static TOHI.Options;
+using static TOHI.Utils;
 
-namespace TOHE.Roles.Crewmate;
+namespace TOHI.Roles.Crewmate;
 
 internal class Lookout : RoleBase
 {

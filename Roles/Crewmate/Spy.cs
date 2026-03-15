@@ -1,10 +1,10 @@
 using Hazel;
-using TOHE.Modules;
-using TOHE.Modules.Rpc;
-using static TOHE.Options;
-using static TOHE.Utils;
+using TOHI.Modules;
+using TOHI.Modules.Rpc;
+using static TOHI.Options;
+using static TOHI.Utils;
 
-namespace TOHE.Roles.Crewmate;
+namespace TOHI.Roles.Crewmate;
 
 internal class Spy : RoleBase
 {

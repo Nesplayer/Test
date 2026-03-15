@@ -3,7 +3,7 @@ using Hazel;
 using InnerNet;
 using System;
 
-namespace TOHE.Modules.Rpc;
+namespace TOHI.Modules.Rpc;
 
 [HarmonyPatch]
 public class RpcUtils

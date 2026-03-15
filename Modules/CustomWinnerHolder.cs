@@ -1,6 +1,6 @@
 using Hazel;
 
-namespace TOHE;
+namespace TOHI;
 
 public static class CustomWinnerHolder
 {

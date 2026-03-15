@@ -1,4 +1,4 @@
-namespace TOHE.Patches;
+namespace TOHI.Patches;
 
 // https://github.com/tukasa0001/TownOfHost/blob/main/Patches/ActionButtonPatch.cs
 

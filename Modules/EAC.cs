@@ -1,9 +1,9 @@
 using Hazel;
 using InnerNet;
 using System;
-using static TOHE.Translator;
+using static TOHI.Translator;
 
-namespace TOHE;
+namespace TOHI;
 
 internal class EAC
 {

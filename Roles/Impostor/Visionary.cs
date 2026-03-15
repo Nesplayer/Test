@@ -1,6 +1,6 @@
-using TOHE.Roles.Neutral;
+using TOHI.Roles.Neutral;
 
-namespace TOHE.Roles.Impostor;
+namespace TOHI.Roles.Impostor;
 
 internal class Visionary : RoleBase
 {

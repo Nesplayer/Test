@@ -1,8 +1,8 @@
 using AmongUs.InnerNet.GameDataMessages;
-using TOHE.Modules.Rpc;
-using static TOHE.Options;
+using TOHI.Modules.Rpc;
+using static TOHI.Options;
 
-namespace TOHE.Roles.AddOns.Common;
+namespace TOHI.Roles.AddOns.Common;
 
 // https://github.com/Yumenopai/TownOfHost_Y/blob/main/Roles/Crewmate/Y/Rainbow.cs
 public class Rainbow : IAddon

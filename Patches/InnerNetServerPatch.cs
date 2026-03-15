@@ -1,9 +1,9 @@
 using System;
 using Hazel;
 using InnerNet;
-using static TOHE.Translator;
+using static TOHI.Translator;
 
-namespace TOHE;
+namespace TOHI;
 
 [HarmonyPatch(typeof(InnerNetServer), nameof(InnerNetServer.HandleMessage))]
 class ServerHandleMessagePatch

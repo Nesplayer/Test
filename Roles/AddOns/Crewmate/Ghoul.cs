@@ -1,6 +1,6 @@
-using static TOHE.Options;
+using static TOHI.Options;
 
-namespace TOHE.Roles.AddOns.Crewmate;
+namespace TOHI.Roles.AddOns.Crewmate;
 
 public class Ghoul : IAddon
 {

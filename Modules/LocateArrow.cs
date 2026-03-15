@@ -1,9 +1,9 @@
 using Hazel;
-using TOHE.Modules;
-using TOHE.Modules.Rpc;
+using TOHI.Modules;
+using TOHI.Modules.Rpc;
 using UnityEngine;
 
-namespace TOHE;
+namespace TOHI;
 
 static class LocateArrow
 {

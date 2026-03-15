@@ -1,8 +1,8 @@
-using TOHE.Modules;
-using TOHE.Roles.Core;
-using static TOHE.Options;
+using TOHI.Modules;
+using TOHI.Roles.Core;
+using static TOHI.Options;
 
-namespace TOHE.Roles.Impostor;
+namespace TOHI.Roles.Impostor;
 
 internal class CursedWolf : RoleBase
 {

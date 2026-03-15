@@ -1,4 +1,4 @@
-namespace TOHE;
+namespace TOHI;
 
 [HarmonyPatch(typeof(LogicGameFlowNormal), nameof(LogicGameFlowNormal.IsGameOverDueToDeath))]
 class DontBlackoutPatch

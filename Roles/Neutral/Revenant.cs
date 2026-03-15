@@ -1,7 +1,7 @@
-using TOHE.Roles.Core;
-using static TOHE.Translator;
+using TOHI.Roles.Core;
+using static TOHI.Translator;
 
-namespace TOHE.Roles.Neutral;
+namespace TOHI.Roles.Neutral;
 internal class Revenant : RoleBase
 {
     //===========================SETUP================================\\

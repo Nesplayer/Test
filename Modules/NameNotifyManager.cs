@@ -1,8 +1,8 @@
 using Hazel;
-using TOHE.Modules.Rpc;
+using TOHI.Modules.Rpc;
 using UnityEngine;
 
-namespace TOHE;
+namespace TOHI;
 
 public static class NameNotifyManager
 {

@@ -1,6 +1,6 @@
-using TOHE.Roles.Core;
+using TOHI.Roles.Core;
 
-namespace TOHE;
+namespace TOHI;
 
 [HarmonyPatch(typeof(OneWayShadows), nameof(OneWayShadows.IsIgnored))]
 public static class OneWayShadowsIsIgnoredPatch

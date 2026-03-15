@@ -1,10 +1,10 @@
 using AmongUs.GameOptions;
-using TOHE.Modules;
-using TOHE.Roles.Core;
-using TOHE.Roles.Crewmate;
-using static TOHE.Translator;
+using TOHI.Modules;
+using TOHI.Roles.Core;
+using TOHI.Roles.Crewmate;
+using static TOHI.Translator;
 
-namespace TOHE.Roles.Impostor;
+namespace TOHI.Roles.Impostor;
 
 internal class Eraser : RoleBase
 {
@@ -141,15 +141,15 @@ internal class Eraser : RoleBase
             ? role
             : roleType switch
             {
-                RoleTypes.Crewmate => CustomRoles.CrewmateTOHE,
-                RoleTypes.Scientist => CustomRoles.ScientistTOHE,
-                RoleTypes.Tracker => CustomRoles.TrackerTOHE,
-                RoleTypes.Noisemaker => CustomRoles.NoisemakerTOHE,
-                RoleTypes.Engineer => CustomRoles.EngineerTOHE,
-                RoleTypes.Impostor when role.IsCrewmate() => CustomRoles.CrewmateTOHE,
-                RoleTypes.Impostor => CustomRoles.ImpostorTOHE,
-                RoleTypes.Shapeshifter => CustomRoles.ShapeshifterTOHE,
-                RoleTypes.Phantom => CustomRoles.PhantomTOHE,
+                RoleTypes.Crewmate => CustomRoles.CrewmateTOHI,
+                RoleTypes.Scientist => CustomRoles.ScientistTOHI,
+                RoleTypes.Tracker => CustomRoles.TrackerTOHI,
+                RoleTypes.Noisemaker => CustomRoles.NoisemakerTOHI,
+                RoleTypes.Engineer => CustomRoles.EngineerTOHI,
+                RoleTypes.Impostor when role.IsCrewmate() => CustomRoles.CrewmateTOHI,
+                RoleTypes.Impostor => CustomRoles.ImpostorTOHI,
+                RoleTypes.Shapeshifter => CustomRoles.ShapeshifterTOHI,
+                RoleTypes.Phantom => CustomRoles.PhantomTOHI,
                 _ => role,
             };
     }

@@ -1,5 +1,5 @@
 
-namespace TOHE.Roles.AddOns.Common;
+namespace TOHI.Roles.AddOns.Common;
 
 public class Seer : IAddon
 {

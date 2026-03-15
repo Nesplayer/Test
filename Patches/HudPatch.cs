@@ -1,11 +1,11 @@
 using System.Text;
 using TMPro;
-using TOHE.Roles.AddOns.Common;
-using TOHE.Roles.Core;
+using TOHI.Roles.AddOns.Common;
+using TOHI.Roles.Core;
 using UnityEngine;
-using static TOHE.Translator;
+using static TOHI.Translator;
 
-namespace TOHE;
+namespace TOHI;
 
 [HarmonyPatch(typeof(HudManager), nameof(HudManager.Start))]
 class HudManagerStartPatch

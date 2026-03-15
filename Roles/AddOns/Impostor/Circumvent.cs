@@ -1,5 +1,5 @@
 
-namespace TOHE.Roles.AddOns.Impostor;
+namespace TOHI.Roles.AddOns.Impostor;
 
 public class Circumvent : IAddon
 {

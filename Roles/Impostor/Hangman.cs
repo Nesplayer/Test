@@ -1,11 +1,11 @@
 using AmongUs.GameOptions;
-using TOHE.Roles.AddOns.Impostor;
-using TOHE.Roles.Core;
-using TOHE.Roles.Double;
+using TOHI.Roles.AddOns.Impostor;
+using TOHI.Roles.Core;
+using TOHI.Roles.Double;
 using UnityEngine;
-using static TOHE.Options;
+using static TOHI.Options;
 
-namespace TOHE.Roles.Impostor;
+namespace TOHI.Roles.Impostor;
 
 internal class Hangman : RoleBase
 {

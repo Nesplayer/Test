@@ -1,6 +1,6 @@
 using System;
 
-namespace TOHE.Modules;
+namespace TOHI.Modules;
 
 class LogHandler(string tag) : ILogHandler
 {

@@ -1,9 +1,9 @@
 using AmongUs.GameOptions;
-using static TOHE.Options;
-using static TOHE.Translator;
-using static TOHE.Utils;
+using static TOHI.Options;
+using static TOHI.Translator;
+using static TOHI.Utils;
 
-namespace TOHE;
+namespace TOHI;
 
 public abstract class PariahManager : RoleBase // NO, THIS IS NOT A ROLE
 {

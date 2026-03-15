@@ -1,10 +1,10 @@
-using TOHE.Roles.Core;
-using TOHE.Roles.Crewmate;
-using TOHE.Roles.Double;
-using static TOHE.Translator;
-using static TOHE.Utils;
+using TOHI.Roles.Core;
+using TOHI.Roles.Crewmate;
+using TOHI.Roles.Double;
+using static TOHI.Translator;
+using static TOHI.Utils;
 
-namespace TOHE.Roles.Impostor;
+namespace TOHI.Roles.Impostor;
 
 internal class Godfather : RoleBase
 {

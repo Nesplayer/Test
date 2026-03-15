@@ -1,12 +1,12 @@
 using AmongUs.GameOptions;
 using Hazel;
-using TOHE.Modules;
-using TOHE.Modules.Rpc;
-using TOHE.Roles.Coven;
-using TOHE.Roles.Neutral;
-using static TOHE.Options;
+using TOHI.Modules;
+using TOHI.Modules.Rpc;
+using TOHI.Roles.Coven;
+using TOHI.Roles.Neutral;
+using static TOHI.Options;
 
-namespace TOHE.Roles.Crewmate;
+namespace TOHI.Roles.Crewmate;
 
 internal class Investigator : RoleBase
 {

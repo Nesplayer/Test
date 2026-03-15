@@ -1,19 +1,19 @@
 using Hazel;
 using System.Text;
 using System.Text.RegularExpressions;
-using TOHE.Modules;
-using TOHE.Modules.ChatManager;
-using TOHE.Modules.Rpc;
-using TOHE.Patches;
-using TOHE.Roles.Core;
-using TOHE.Roles.Double;
+using TOHI.Modules;
+using TOHI.Modules.ChatManager;
+using TOHI.Modules.Rpc;
+using TOHI.Patches;
+using TOHI.Roles.Core;
+using TOHI.Roles.Double;
 using UnityEngine;
-using static TOHE.Options;
-using static TOHE.Translator;
-using static TOHE.Utils;
+using static TOHI.Options;
+using static TOHI.Translator;
+using static TOHI.Utils;
 
 
-namespace TOHE.Roles.Neutral;
+namespace TOHI.Roles.Neutral;
 internal class Pirate : RoleBase
 {
     //===========================SETUP================================\\

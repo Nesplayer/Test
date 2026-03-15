@@ -1,10 +1,10 @@
 using AmongUs.GameOptions;
 using Hazel;
 using System.Text;
-using TOHE.Roles.Core;
+using TOHI.Roles.Core;
 using UnityEngine;
 
-namespace TOHE;
+namespace TOHI;
 
 public abstract class RoleBase
 {

@@ -1,12 +1,12 @@
-using TOHE.Roles.AddOns.Common;
-using TOHE.Roles.Core;
-using TOHE.Roles.Crewmate;
-using TOHE.Roles.Neutral;
+using TOHI.Roles.AddOns.Common;
+using TOHI.Roles.Core;
+using TOHI.Roles.Crewmate;
+using TOHI.Roles.Neutral;
 using UnityEngine;
-using static TOHE.Options;
-using static TOHE.Translator;
+using static TOHI.Options;
+using static TOHI.Translator;
 
-namespace TOHE.Roles.Coven;
+namespace TOHI.Roles.Coven;
 
 internal class Necromancer : CovenManager
 {

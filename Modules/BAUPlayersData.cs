@@ -1,5 +1,5 @@
 
-namespace TOHE.Modules;
+namespace TOHI.Modules;
 
 public class BAUPlayersData
 {

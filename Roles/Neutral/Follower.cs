@@ -1,13 +1,13 @@
 using Hazel;
 using Il2CppSystem;
-using TOHE.Modules;
-using TOHE.Modules.Rpc;
+using TOHI.Modules;
+using TOHI.Modules.Rpc;
 using UnityEngine;
-using static TOHE.Options;
-using static TOHE.Translator;
+using static TOHI.Options;
+using static TOHI.Translator;
 
 
-namespace TOHE.Roles.Neutral;
+namespace TOHI.Roles.Neutral;
 
 internal class Follower : RoleBase
 {

@@ -1,7 +1,7 @@
-using TOHE.Roles.Crewmate;
-using static TOHE.Options;
+using TOHI.Roles.Crewmate;
+using static TOHI.Options;
 
-namespace TOHE.Roles.AddOns.Crewmate;
+namespace TOHI.Roles.AddOns.Crewmate;
 
 public class Bloodthirst : IAddon
 {

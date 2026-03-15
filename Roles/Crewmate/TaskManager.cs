@@ -1,13 +1,13 @@
 using System.Text;
-using TOHE.Modules;
-using TOHE.Roles.AddOns;
-using TOHE.Roles.Core;
+using TOHI.Modules;
+using TOHI.Roles.AddOns;
+using TOHI.Roles.Core;
 using UnityEngine;
-using static TOHE.Options;
-using static TOHE.Translator;
-using static TOHE.Utils;
+using static TOHI.Options;
+using static TOHI.Translator;
+using static TOHI.Utils;
 
-namespace TOHE.Roles.Crewmate;
+namespace TOHI.Roles.Crewmate;
 
 internal class TaskManager : RoleBase
 {

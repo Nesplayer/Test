@@ -1,9 +1,9 @@
 using System;
 using System.Threading.Tasks;
-using TOHE.Modules;
-using static TOHE.Translator;
+using TOHI.Modules;
+using static TOHI.Translator;
 
-namespace TOHE.Patches.HideNSeek;
+namespace TOHI.Patches.HideNSeek;
 
 [HarmonyPatch(typeof(PlayerControl), nameof(PlayerControl.CheckMurder))]
 class CheckMurderInHidenSeekPatch

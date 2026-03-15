@@ -1,4 +1,4 @@
-namespace TOHE.Modules.Rpc
+namespace TOHI.Modules.Rpc
 {
     class RpcPlaySound : BaseModdedRpc
     {

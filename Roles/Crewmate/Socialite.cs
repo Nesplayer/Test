@@ -1,10 +1,10 @@
 using Hazel;
-using TOHE.Modules;
-using TOHE.Modules.Rpc;
-using static TOHE.Options;
-using static TOHE.Translator;
-using static TOHE.Utils;
-namespace TOHE.Roles.Crewmate;
+using TOHI.Modules;
+using TOHI.Modules.Rpc;
+using static TOHI.Options;
+using static TOHI.Translator;
+using static TOHI.Utils;
+namespace TOHI.Roles.Crewmate;
 
 internal class Socialite : RoleBase
 {

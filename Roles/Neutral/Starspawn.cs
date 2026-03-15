@@ -1,13 +1,13 @@
 using Hazel;
-using TOHE.Modules.Rpc;
-using TOHE.Roles.Core;
-using static TOHE.Options;
-using static TOHE.Translator;
-using static TOHE.Utils;
-using TOHE.Modules.ChatManager;
-using TOHE.Patches;
+using TOHI.Modules.Rpc;
+using TOHI.Roles.Core;
+using static TOHI.Options;
+using static TOHI.Translator;
+using static TOHI.Utils;
+using TOHI.Modules.ChatManager;
+using TOHI.Patches;
 
-namespace TOHE.Roles.Neutral;
+namespace TOHI.Roles.Neutral;
 
 internal class Starspawn : PariahManager
 {

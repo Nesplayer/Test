@@ -3,12 +3,12 @@ using Hazel;
 using System;
 using UnityEngine;
 using System.Text;
-using static TOHE.Utils;
-using static TOHE.Options;
-using static TOHE.Translator;
-using TOHE.Roles.Core;
+using static TOHI.Utils;
+using static TOHI.Options;
+using static TOHI.Translator;
+using TOHI.Roles.Core;
 
-namespace TOHE.Roles.Crewmate;
+namespace TOHI.Roles.Crewmate;
 
 internal class Tracker : RoleBase
 {

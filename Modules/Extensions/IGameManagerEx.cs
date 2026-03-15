@@ -1,6 +1,6 @@
 using AmongUs.GameOptions;
 
-namespace TOHE.Modules.Extensions;
+namespace TOHI.Modules.Extensions;
 
 public static class IGameManagerEx
 {

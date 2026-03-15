@@ -1,5 +1,5 @@
 
-namespace TOHE;
+namespace TOHI;
 
 internal class DefaultSetup : RoleBase
 {

@@ -1,11 +1,11 @@
 using AmongUs.GameOptions;
 using Hazel;
-using TOHE.Modules.Rpc;
-using TOHE.Roles.AddOns.Impostor;
+using TOHI.Modules.Rpc;
+using TOHI.Roles.AddOns.Impostor;
 using UnityEngine;
-using static TOHE.Options;
+using static TOHI.Options;
 
-namespace TOHE.Roles.Impostor;
+namespace TOHI.Roles.Impostor;
 
 internal class Crewpostor : RoleBase
 {

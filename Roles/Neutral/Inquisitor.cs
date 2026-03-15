@@ -1,17 +1,17 @@
-using TOHE.Roles.Neutral;
-using TOHE.Modules.Rpc;
-using TOHE.Roles.Core;
+using TOHI.Roles.Neutral;
+using TOHI.Modules.Rpc;
+using TOHI.Roles.Core;
 
-using static TOHE.Translator;
+using static TOHI.Translator;
 using Hazel;
 using UnityEngine;
 using System;
-using TOHE.Roles.Coven;
-using TOHE.Roles.Crewmate;
+using TOHI.Roles.Coven;
+using TOHI.Roles.Crewmate;
 using System.Text;
-using TOHE.Roles.AddOns.Common;
+using TOHI.Roles.AddOns.Common;
 
-namespace TOHE.Roles.Neutral;
+namespace TOHI.Roles.Neutral;
 
 internal class Inquisitor : RoleBase
 {

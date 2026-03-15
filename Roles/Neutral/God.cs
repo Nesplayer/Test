@@ -1,6 +1,6 @@
-using static TOHE.MeetingHudStartPatch;
+using static TOHI.MeetingHudStartPatch;
 
-namespace TOHE.Roles.Neutral;
+namespace TOHI.Roles.Neutral;
 
 internal class God : RoleBase
 {

@@ -4,7 +4,7 @@ using Il2CppInterop.Runtime.Attributes;
 using Il2CppInterop.Runtime.Injection;
 using System;
 
-namespace TOHE.Modules.Rpc
+namespace TOHI.Modules.Rpc
 {
     public abstract class BaseModdedRpc : BaseGameDataMessage
     {

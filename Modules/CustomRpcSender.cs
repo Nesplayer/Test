@@ -4,13 +4,13 @@ using Il2CppInterop.Runtime.InteropTypes.Arrays;
 using InnerNet;
 using System;
 using System.Text;
-using TOHE.Roles.Core;
-using TOHE.Roles.Crewmate;
-using TOHE.Roles.Neutral;
-using TOHE.Modules;
+using TOHI.Roles.Core;
+using TOHI.Roles.Crewmate;
+using TOHI.Roles.Neutral;
+using TOHI.Modules;
 using UnityEngine;
 
-namespace TOHE;
+namespace TOHI;
 
 public class CustomRpcSender
 {

@@ -1,7 +1,7 @@
 using UnityEngine;
-using static TOHE.Options;
+using static TOHI.Options;
 
-namespace TOHE.Roles.AddOns.Common;
+namespace TOHI.Roles.AddOns.Common;
 
 public class Guesser : IAddon
 {

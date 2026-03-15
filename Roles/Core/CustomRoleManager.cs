@@ -1,17 +1,17 @@
 using AmongUs.GameOptions;
 using System;
 using System.Text;
-using TOHE.Roles.AddOns;
-using TOHE.Roles.AddOns.Common;
-using TOHE.Roles.AddOns.Crewmate;
-using TOHE.Roles.AddOns.Impostor;
-using TOHE.Roles.Coven;
-using TOHE.Roles.Crewmate;
-using TOHE.Roles.Impostor;
-using TOHE.Roles.Neutral;
-using TOHE.Roles.Vanilla;
+using TOHI.Roles.AddOns;
+using TOHI.Roles.AddOns.Common;
+using TOHI.Roles.AddOns.Crewmate;
+using TOHI.Roles.AddOns.Impostor;
+using TOHI.Roles.Coven;
+using TOHI.Roles.Crewmate;
+using TOHI.Roles.Impostor;
+using TOHI.Roles.Neutral;
+using TOHI.Roles.Vanilla;
 
-namespace TOHE.Roles.Core;
+namespace TOHI.Roles.Core;
 
 public static class CustomRoleManager
 {
@@ -119,7 +119,7 @@ public static class CustomRoleManager
 
         player.GetRoleClass()?.ApplyGameOptions(opt, player.PlayerId);
 
-        if (NoisemakerTOHE.HasEnabled) NoisemakerTOHE.ApplyGameOptionsForOthers(player);
+        if (NoisemakerTOHI.HasEnabled) NoisemakerTOHI.ApplyGameOptionsForOthers(player);
 
         if (DollMaster.HasEnabled && DollMaster.IsDoll(player.PlayerId))
         {

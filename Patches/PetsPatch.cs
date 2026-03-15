@@ -1,4 +1,4 @@
-namespace TOHE;
+namespace TOHI;
 
 public static class PetsPatch
 {

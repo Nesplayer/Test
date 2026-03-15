@@ -1,9 +1,9 @@
-using TOHE.Roles.Coven;
-using TOHE.Roles.Neutral;
-using static TOHE.Options;
-using static TOHE.Translator;
+using TOHI.Roles.Coven;
+using TOHI.Roles.Neutral;
+using static TOHI.Options;
+using static TOHI.Translator;
 
-namespace TOHE.Roles.AddOns.Common;
+namespace TOHI.Roles.AddOns.Common;
 
 public class Aware : IAddon
 {

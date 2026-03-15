@@ -1,10 +1,10 @@
 using AmongUs.GameOptions;
-using TOHE.Modules;
-using static TOHE.Options;
-using static TOHE.Utils;
+using TOHI.Modules;
+using static TOHI.Options;
+using static TOHI.Utils;
 
 
-namespace TOHE.Roles._Ghosts_.Impostor;
+namespace TOHI.Roles._Ghosts_.Impostor;
 
 internal class Minion : RoleBase
 {
